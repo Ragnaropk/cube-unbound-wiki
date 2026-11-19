@@ -134,6 +134,11 @@ table.keys td:first-child{width:220px}
 .branch{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px 16px 8px}
 .branch ul{list-style:none;padding:0;margin:0}
 .branch li{padding:8px 0;border-top:1px solid var(--line)}
+.branch li.evo-form{display:flex;gap:10px;align-items:center}
+.evo-pics{display:flex;gap:2px;flex:none}
+.evo-pics .thumb{width:64px;height:64px}
+.evo-pics.wrap{flex-wrap:wrap;padding-bottom:8px}
+.evo-pics.wrap .thumb{width:52px;height:52px}
 .sw{display:inline-block;width:16px;height:16px;border-radius:4px;border:1px solid var(--line);vertical-align:-3px;margin-right:4px}
 .swl{display:inline-block;margin-right:12px;white-space:nowrap}
 .tips li{margin:.4em 0}
@@ -209,7 +214,7 @@ figcaption{color:var(--dim);font-size:.88rem;margin-top:6px}
 .weblink:hover{text-decoration:none;background:var(--panel)}
 @media (max-width:900px){.weblink{display:none}}
 .vtag{display:inline-block;border-radius:999px;padding:0 9px;font-size:.74rem;font-weight:700;vertical-align:middle;white-space:nowrap;border:1px solid currentColor}
-.vtag.v-disp{color:var(--green)}.vtag.v-fecha{color:var(--gold)}.vtag.v-pronto{color:var(--link)}.vtag.v-dev{color:#9b6fe0}
+.vtag.v-disp{color:var(--green)}.vtag.v-ambas{color:var(--green)}.vtag.v-fecha{color:var(--gold)}.vtag.v-pronto{color:var(--link)}.vtag.v-dev{color:#9b6fe0}
 .alpha{border-top:1px solid var(--line);padding-top:8px;margin-top:22px}.alpha h2 .vtag{font-size:.8rem;margin-left:6px}
 .alpha-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:6px;margin:8px 0 14px}
 .alpha-card{display:flex;align-items:center;gap:8px;padding:4px 8px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--text);font-size:.9rem}
