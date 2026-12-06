@@ -230,3 +230,5 @@ figcaption{color:var(--dim);font-size:.88rem;margin-top:6px}
 .req .reqt thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--dim);background:none}
 .req .reqt tbody th{color:var(--dim);font-weight:600;white-space:nowrap;padding-right:10px}
 .req p{margin:8px 0 0}
+/* 6-dic: la insignia oficial de Google Play (la gratis) */
+.gplay img{display:block;height:56px;width:auto;margin:-7px 0}.gplay-dl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.gplay-dl span{flex:1 1 260px}
